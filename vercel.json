@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "name": "xiaoya-portfolio",
+  "builds": [
+    {
+      "src": "*.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ]
+}
+
